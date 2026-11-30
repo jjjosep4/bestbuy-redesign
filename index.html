@@ -646,15 +646,6 @@
       gap: 10px;
       margin-top: 12px;
     }
-
-    .site-footer {
-      border-top: 1px solid #cccccc;
-      background-color: #ffffff;
-      padding: 14px 0;
-      margin-top: 24px;
-      font-size: 12px;
-      color: #555555;
-    }
   </style>
 </head>
 <body>
@@ -716,12 +707,6 @@
   </div>
 
   <main id="app-root" class="container page-main"></main>
-
-  <footer class="site-footer">
-    <div class="container">
-      CSE 463 Human-Computer Interaction Redesign Prototype &mdash; Academic simulation only. Fictional customer and payment data; no real purchases occur.
-    </div>
-  </footer>
 
   <script>
     var TAX_RATE = 0.081;
@@ -1920,8 +1905,7 @@
               '</div>' +
             '</div>' +
             '<div class="box" style="margin-bottom: 14px;">' +
-              '<h2 style="margin: 0 0 6px 0; font-size: 15px; border-bottom: 1px solid #dddddd; padding-bottom: 6px;">3. Simulated Payment Information</h2>' +
-              '<p class="small-text" style="margin: 0 0 12px 0;">Use fictional card digits only. No real payment is processed in this academic prototype.</p>' +
+              '<h2 style="margin: 0 0 12px 0; font-size: 15px; border-bottom: 1px solid #dddddd; padding-bottom: 6px;">3. Simulated Payment Information</h2>' +
               '<div class="form-group">' +
                 '<label for="f-cardholder" class="form-label">Cardholder Name *</label>' +
                 '<input id="f-cardholder" type="text" class="' + fieldCls('cardholder') + '" value="' + formCardholder + '" placeholder="Jeffrey Joseph" oninput="updateFormField(\'cardholder\', this.value)">' +
@@ -2041,8 +2025,7 @@
         pickupRow = '<tr><th>Store Pickup Location</th><td>Best Buy Tempe &mdash; 1900 E Rio Salado Pkwy, Tempe, AZ 85281 (Ready Today)</td></tr>';
       }
 
-      var placeBtn = '<button type="button" class="btn btn-success btn-full" style="margin-top: 10px; padding: 11px 14px; font-size: 14px;" onclick="placeOrder()">Place Simulated Order (S8)</button>' +
-        '<p class="small-text" style="margin: 8px 0 0 0; text-align: center;">Simulated academic checkout. No real payment will be charged.</p>';
+      var placeBtn = '<button type="button" class="btn btn-success btn-full" style="margin-top: 10px; padding: 11px 14px; font-size: 14px;" onclick="placeOrder()">Place Simulated Order (S8)</button>';
 
       return '<section>' +
         '<div style="margin-bottom: 14px;">' +
@@ -2175,8 +2158,7 @@
               '<tr class="total-row"><th>Final Total Paid</th><td class="num" style="color: #2e7d32;">' + money(completedOrder.totals.total) + '</td></tr>' +
             '</tbody>' +
           '</table>' +
-          '<p class="small-text" style="margin: 14px 0; padding-top: 10px; border-top: 1px solid #dddddd;">Note: This is a simulated academic prototype built for an HCI course assignment. No real order was submitted and no real charge occurred.</p>' +
-          '<div>' +
+          '<div style="margin-top: 14px;">' +
             '<button type="button" class="btn btn-primary" onclick="resetPrototype()">Start New Order / Reset Prototype (S1)</button>' +
           '</div>' +
         '</div>' +
@@ -2218,4 +2200,3 @@
   </script>
 </body>
 </html>
-
